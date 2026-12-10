@@ -2,3 +2,13 @@
 venv/
 __pycache__/
 *.pyc
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# Local sharing package
+AICodeReviewer-Share/
+
+# ZIP distributions
+*.zip
