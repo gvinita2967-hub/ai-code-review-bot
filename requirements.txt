@@ -1,0 +1,9 @@
+
+groq
+fastapi
+uvicorn
+python-dotenv
+requests
+PyGithub
+PyJWT
+cryptography
