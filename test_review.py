@@ -1,5 +1,5 @@
-//test
-def divide(a, b):
-    return a / b
+def get_user():
+    user = {"name": "Vinita"}
+    return user["age"]
 
-print(divide(10, 0))
+print(get_user())
