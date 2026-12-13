@@ -1,7 +1,6 @@
 
-def calculate_total(price, quantity):
-    discount = 10
-    total = price * quantity
-    return total
+def read_number():
+    number = int(input("Enter a number: "))
+    return number
 
-print(calculate_total(100, 2))
+print(read_number())
