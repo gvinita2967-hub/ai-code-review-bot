@@ -1,3 +1,4 @@
+
 def get_user():
     user = {"name": "Vinita"}
     return user["age"]
