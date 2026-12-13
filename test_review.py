@@ -1,6 +1,7 @@
 
-def get_user():
-    user = {"name": "Vinita"}
-    return user["age"]
+def calculate_total(price, quantity):
+    discount = 10
+    total = price * quantity
+    return total
 
-print(get_user())
+print(calculate_total(100, 2))
